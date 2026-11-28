@@ -1,0 +1,29 @@
+/* Botanical olive theme — existing layouts and motion preserved. */
+body {background:#303b23;color:#f6eddb;}
+.site-header,.foot {background:#29351f;}
+.hero {background:radial-gradient(ellipse at 50% 45%,#53613a,#35452a 58%,#27351f);}
+.hero::before {opacity:.58;}
+#story.story,#gallery,.featured,.photo-reel,#menu,#visit,#parking.parking-section {
+ background-color:#38462b;color:#f6eddb;position:relative;isolation:isolate;
+ background-image:linear-gradient(125deg,#26351f66,transparent 48%,#75824b22),url('menu/leaf-olive.png'),url('menu/leaf-clay.png');
+ background-position:center,left -160px top -120px,right -170px bottom -150px;
+ background-size:cover,clamp(380px,48vw,720px) auto,clamp(350px,43vw,650px) auto;
+ background-repeat:no-repeat;
+}
+#story.story,#gallery {background-color:#414e30;}
+#story::before,#menu::before,.visit::before {opacity:.12;}
+.story-copy .copy,.copy,.parking-card p,.parking-note,.parking-map figcaption {color:#f1e7d0;}
+.story-copy .eyebrow,.text-link:hover {color:#ffc08d;}
+#menu .menu-shell {background:#28351eea;}
+#parking .parking-layout {max-width:1300px;margin:auto;grid-template-columns:1.1fr .9fr;align-items:center;}
+#parking .parking-card {background:#26351ed9;border:1px solid #a6ac7755;border-radius:14px;padding:24px;margin-bottom:14px;}
+#parking .parking-card h3 {font-size:1.25rem;}
+#parking .parking-card p {font-size:1rem;}
+#parking .parking-map {max-width:520px;width:100%;justify-self:center;padding:12px;background:#26351ed9;border:1px solid #a6ac7755;border-radius:14px;}
+#parking .parking-heading {margin-inline:auto;max-width:1300px;}
+@media(max-width:760px){#parking .parking-layout{grid-template-columns:1fr;}#parking .parking-card{grid-template-columns:42px 1fr;padding:16px;gap:10px;} }
+
+/* Rounded original parking notice */
+#parking .parking-map {border-radius:24px;}
+#parking .parking-map > a {display:block;border-radius:18px;overflow:hidden;}
+#parking .parking-map img {display:block;width:100%;height:auto;border-radius:18px;}
